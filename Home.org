@@ -20,6 +20,7 @@
      - music plays from one playlist for 25mns (configurable), then
      - interrupted by commenter announcing a 5mn pause with a distinct music (commercial), and
      - announce end of pause with return to "Work" music
+     - More details in [[pomodoroExtension.org]]
    - Telegram  :: 
      - a user can send to one of his contact some short audio comments associated with a category, such as 
        - "Here is a song that will make you think of me" :before song:
