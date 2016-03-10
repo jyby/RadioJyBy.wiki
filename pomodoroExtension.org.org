@@ -1,11 +1,13 @@
 * Extension: Musical Pomodoro			
 ** DESCRIPTION
-   1. user selects a =work= playlist and a =pause= playlist.
-   2. music plays for 25mns (configurable) from the =work= playlist,
-   3. comenter announces a 5mn pause (configurable), along with some compliment about how well the user worked,
-   4. music plays for 5mns (configurable) from the =work= playlist,
-   5. comenter announces the end of pause
+
+   1. user selects a =work= play-list and a =pause= play-list.
+   2. music plays for 25mns (configurable) from the =work= play-list,
+   3. commenter announces a 5mn pause (configurable), along with some compliment about how well the user worked,
+   4. music plays for 5mns (configurable) from the =work= play-list,
+   5. commenter announces the end of pause
    6. GOTO 2 
+
 ** COMPETITION
 *** Typing break software
     Many typing break software can be used for pomodoro, except that not all mental work require typing on the keyboard....
